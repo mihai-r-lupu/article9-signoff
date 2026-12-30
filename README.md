@@ -12,7 +12,7 @@ rests on, and what has changed since.
 
 ## How it works
 
-A company uses an AI system that ranks job applications.
+A company sells an AI system that ranks job applications.
 
 1. **Anna writes the assessment.** She lists the risks, what is done about each one, and how each
    is tested. For every test she sets the pass mark first. Once a result is in, she cannot move it to
